@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jade's Christmas Caroling</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Mountains+of+Christmas:wght@700&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Clicking the bucket ticks this box, and CSS then hides the intro -->
+  <input type="checkbox" id="open-bucket" aria-label="Open the Christmas bucket and enter the website">
+
+  <div class="snow" aria-hidden="true"><i>❄</i><i>❄</i><i>❄</i><i>❄</i><i>❄</i><i>❄</i><i>❄</i><i>❄</i><i>❄</i><i>❄</i><i>❄</i><i>❄</i><i>❄</i><i>❄</i><i>❄</i><i>❄</i></div>
+
+  <!-- ========== INTRO ========== -->
+  <div class="intro">
+    <p class="script">Ho ho ho!</p>
+    <h2>A Christmas Surprise Awaits</h2>
+
+    <label for="open-bucket" class="bucket">
+      <span class="gifts" aria-hidden="true">
+        <span class="gift g1"></span><span class="gift g2"></span><span class="gift g3"></span>
+        <span class="cane"></span>
+      </span>
+      <span class="handle" aria-hidden="true"></span>
+      <span class="rim" aria-hidden="true"></span>
+      <span class="pail"><span class="tag">❄<br>Open Me!</span></span>
+    </label>
+
+    <p class="hint">Tap the bucket to come caroling</p>
+  </div>
+
+  <!-- ========== MAIN PAGE ========== -->
+   <!-- Put your song in the same folder as this file and name it music.mp4 -->
+  <audio id="music" src="music.mp3" loop preload="auto"></audio>
+  <button type="button" id="music-btn" class="music-btn" aria-label="Play or pause music">🔇 Play music</button>
+
+  <div class="site">
+    <div class="lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+    <header class="nav">
+      <a class="logo" href="#home">🎄 Jade's Caroling</a>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#album">My Album</a>
+        <a href="#gift">Send a Gift</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-text">
+          <p class="script">Tis the season to sing</p>
+          <h1>Jade's Christmas Caroling</h1>
+          <p>Hi, I'm Jade! I'm bringing songs, smiles and holiday cheer to your doorstep. Open your door, sing along with me and share the joy.</p>
+          <div class="buttons">
+            <a class="btn red" href="#gift">Send Me a Gift</a>
+            <a class="btn green" href="#album">See My Album</a>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <img src="images/night-market.jpg" width="864" height="1152" alt="Jade holding a bucket of presents at a night Christmas market">
+        </div>
+      </section>
+
+      <section class="album" id="album">
+        <p class="script">My merry moments</p>
+        <h2>My Christmas Album</h2>
+        <p class="swipe">Swipe or scroll sideways ➜</p>
+        <div class="cards" tabindex="0">
+      <figure class="card">
+        <div class="frame"><img src="images/carolers-group.jpg" width="736" height="1311" alt="Carolers in Christmas sweaters under a glowing Merry Christmas wreath"></div>
+        <figcaption><h3>Merry Christmas!</h3><p>Songs under the glowing wreath.</p></figcaption>
+      </figure>
+      <figure class="card">
+        <div class="frame"><img src="images/door-surprise.jpg" width="1086" height="1448" alt="Caroler in a Santa suit peeking through a doorway, holding a bucket of gifts" ></div>
+        <figcaption><h3>Knock, Knock!</h3><p>A happy face at your door with a bucket full of surprises.</p></figcaption>
+      </figure>
+      <figure class="card">
+        <div class="frame"><img src="images/santa-tree.jpg" width="1086" height="1448" alt="Caroler in a Santa suit holding a gift bag beside a lit Christmas tree" ></div>
+        <figcaption><h3>Beside the Tree</h3><p>Warm lights, red ribbons and a Santa-sized smile.</p></figcaption>
+      </figure>
+      <figure class="card">
+        <div class="frame"><img src="images/cozy-sweater.jpg" width="864" height="1152" alt="Caroler in a Christmas sweater holding a bucket and wish list" ></div>
+        <figcaption><h3>Cozy Sweater Season</h3><p>Reindeer, snowflakes and a wish list ready to go.</p></figcaption>
+      </figure>
+      <figure class="card">
+        <div class="frame"><img src="images/present-please.jpg" width="1086" height="1448" alt="Caroler in a Santa hat holding a sign asking for a present" ></div>
+        <figcaption><h3>A Little Present?</h3><p>The sweetest question of the season.</p></figcaption>
+      </figure>
+        </div>
+      </section>
+
+      <section class="gift-section" id="gift">
+        <p class="script">Warm wishes this winter</p>
+        <h2>Send Jade a Christmas Gift</h2>
+
+        <div class="gift-layout">
+          <div class="qr-card">
+            <span class="holly" aria-hidden="true">🎄❄🎁</span>
+            <p class="qr-title">GCash</p>
+            <div class="qr-box">
+              <img src="qrcode.png" width="1032" height="1032" alt="Jade's GCash QR code">
+            </div>
+            <p class="qr-name">Jade</p>
+            <p class="qr-number">0938 047 8171</p>
+            <p class="qr-fee">Transfer fees may apply.</p>
+          </div>
+
+          <div class="gift-info">
+            <h3>How to Scan</h3>
+            <ol>
+              <li>Open your GCash app.</li>
+              <li>Tap <b>QR</b> to open the scanner.</li>
+              <li>Point your camera at the code. On the same phone, take a screenshot and upload it from your gallery.</li>
+              <li>Check the details, type your amount and send.</li>
+            </ol>
+            <p class="or">You can also use <b>Send Money</b> to <b class="num">09380478171</b></p>
+
+            <div class="thanks">
+              <p class="script">Thank you so much!</p>
+              <p>Your kindness warms this cold December night. May your home be filled with love, laughter and blessings. Merry Christmas and a Happy New Year!</p>
+              <p class="sign">With love, Jade ❄</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p class="script">Merry Christmas &amp; a Happy New Year!</p>
+      <label for="open-bucket" class="again">Back to the bucket</label>
+    </footer>
+  </div>
+  <!-- Browsers only allow music after a tap, so this small script starts it when the bucket opens -->
+  <script>
+    const box = document.getElementById('open-bucket');
+    const music = document.getElementById('music');
+    const btn = document.getElementById('music-btn');
+    const label = () => btn.textContent = music.paused ? '🔇 Play music' : '🎵 Pause music';
+    const play = () => music.play().catch(label);
+    box.addEventListener('change', () => box.checked ? play() : music.pause());
+    btn.addEventListener('click', () => music.paused ? play() : music.pause());
+    music.addEventListener('play', label);
+    music.addEventListener('pause', label);
+  </script>
+</body>
+</html>
